@@ -1,0 +1,97 @@
+{
+  "deviceUuid": "61ef559f-9073-4749-bff1-cec279ba3554",
+  "features": [
+    {
+      "type": "relay",
+      "pin": 0,
+      "name": "RELAY Pin 0",
+      "settings": {
+        "state": true
+      },
+      "timer": {
+        "enabled": true,
+        "start": "21:00",
+        "end": "23:00"
+      },
+      "manual": {
+        "enabled": false
+      },
+      "_id": "69234132e9e09e66141b330c"
+    },
+    {
+      "type": "relay",
+      "pin": 2,
+      "name": "RELAY Pin 2",
+      "settings": {
+        "state": false
+      },
+      "timer": {
+        "enabled": false,
+        "start": "18:55",
+        "end": "19:05"
+      },
+      "manual": {
+        "enabled": true
+      },
+      "_id": "692345c9e9e09e66141b332b"
+    },
+    {
+      "type": "led",
+      "pin": 5,
+      "name": "LED Pin 5",
+      "settings": {
+        "count": 16,
+        "brightness": 255,
+        "smooth_fade": false,
+        "speed": 1,
+        "effect": "rainbowCycle",
+        "type": "ws2812b",
+        "colors": []
+      },
+      "timer": {
+        "enabled": true,
+        "start": "21:00",
+        "end": "23:55"
+      },
+      "manual": {
+        "enabled": false
+      },
+      "_id": "69234f3b30a423e69ccfdb9e"
+    },
+    {
+      "type": "relay",
+      "pin": 4,
+      "name": "RELAY Pin 4",
+      "settings": {
+        "state": true
+      },
+      "timer": {
+        "enabled": true,
+        "start": "09:00",
+        "end": "23:00"
+      },
+      "manual": {
+        "enabled": false
+      },
+      "_id": "6923506830a423e69ccfdbbe"
+    },
+    {
+      "type": "relay",
+      "pin": 14,
+      "name": "RELAY Pin 14",
+      "settings": {
+        "state": true
+      },
+      "timer": {
+        "enabled": true,
+        "start": "15:00",
+        "end": "21:00"
+      },
+      "manual": {
+        "enabled": false
+      },
+      "_id": "6923506830a423e69ccfdbbf"
+    }
+  ],
+  "updatedAt": "2025-12-07T17:42:19.446Z"
+}
